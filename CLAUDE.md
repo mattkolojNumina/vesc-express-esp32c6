@@ -23,11 +23,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ./vesc quick          # Fast build + flash cycle
 ```
 
-### **🔧 Specialized Tools** (24+ Python tools in `tools/` directory)
+### **🔧 Specialized Tools** (22 Python tools in `tools/` directory)
 - **Troubleshooting**: `python tools/comprehensive_troubleshooting.py`
+- **Unified Debugging**: `python tools/esp32c6_unified_debugger.py`
 - **Device Analysis**: `python tools/esptool_advanced_suite.py --info-only`
 - **Static Analysis**: `python tools/static_analysis_suite.py`
-- **OpenOCD Automation**: `python tools/openocd_telnet_demo.py`
+- **Debug Helper**: `python tools/debug_helper.py`
 - **Memory Debugging**: `python tools/esp32c6_memory_debug.py`
 
 ### **📚 Documentation & Guides**

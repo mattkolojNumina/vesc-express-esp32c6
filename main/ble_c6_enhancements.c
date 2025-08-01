@@ -106,7 +106,7 @@ void ble_c6_enable_extended_advertising(void) {
     ESP_LOGI(TAG, "Enabling extended advertising for longer range and larger payloads");
     
     // Configure extended advertising parameters with research-based optimization
-    esp_ble_gap_ext_adv_params_t ext_adv_params = {
+    esp_ble_gap_ext_adv_params_t ext_adv_params __attribute__((unused)) = {
         .type = ESP_BLE_GAP_SET_EXT_ADV_PROP_CONNECTABLE,
         .interval_min = current_config.adv_interval_min,
         .interval_max = current_config.adv_interval_max,
